@@ -8,6 +8,7 @@ authors:
     email: flowtestpro@gmail.com
 version: 1.0.0
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25406402"
 repository-code: "https://github.com/flowtestpro-svg/erdos-791-lean4"
 url: "https://github.com/flowtestpro-svg/erdos-791-lean4"
 license:

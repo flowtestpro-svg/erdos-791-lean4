@@ -1,5 +1,7 @@
 # erdos-791-lean4 — Machine-Verified Bounds for Finite Additive 2-Bases (Erdős Problem #791), v1.0.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25406402.svg)](https://doi.org/10.5281/zenodo.25406402)
+
 **Author:** Jamie Aten · **Contact:** flowtestpro@gmail.com · **Release:** v1.0.0 (December 18, 2026) · **Repository:** https://github.com/flowtestpro-svg/erdos-791-lean4
 
 This repository contains the Lean 4.37.0 formalization, exact certificates, replay scripts and manuscript for explicit and asymptotic bounds on finite additive 2-bases supported on $[0, n]$. The body of this README, starting at "Main results and scope" below, is the Round 4 package documentation and is unchanged.
@@ -42,7 +44,9 @@ Compared with the Round 4 package, the manuscript's author line now reads "Jamie
 
 See [\`CITATION.cff\`](CITATION.cff). Suggested citation:
 
-> J. Aten, *Machine-Verified Explicit and Asymptotic Bounds for Finite Additive 2-Bases Supported on [0, n] (Erdős Problem #791)*, version 1.0.0, December 18, 2026, https://github.com/flowtestpro-svg/erdos-791-lean4.
+> J. Aten, *Machine-Verified Explicit and Asymptotic Bounds for Finite Additive 2-Bases Supported on [0, n] (Erdős Problem #791)*, version 1.0.0, December 18, 2026, Zenodo, https://doi.org/10.5281/zenodo.25406402 . Repository: https://github.com/flowtestpro-svg/erdos-791-lean4 .
+
+The DOI [10.5281/zenodo.25406402](https://doi.org/10.5281/zenodo.25406402) identifies the archived v1.0.0 release. The concept DOI [10.5281/zenodo.25406401](https://doi.org/10.5281/zenodo.25406401) represents all versions and always resolves to the latest one.
 
 ---
 
