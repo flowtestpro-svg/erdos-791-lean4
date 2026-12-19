@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 Jamie Aten
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+Licensing notes for this repository
+--------------------------------------------------------------------------------
+
+1. Code. The source code in this repository (including the Lean 4 development
+   under lean/, the certificate, bridge, structural and audit scripts, and the
+   manuscript synchronizer paper/check_paper_sync.py) is released under the MIT
+   License above, except for the adapted third-party material described in
+   item 3.
+
+2. Manuscript. The manuscript in paper/ (erdos791_nextgen_paper.tex,
+   erdos791_nextgen_paper.md and erdos791_nextgen_paper.pdf) is licensed under
+   the Creative Commons Attribution 4.0 International License (CC-BY-4.0),
+   Copyright (c) 2026 Jamie Aten. See paper/LICENSE-PAPER.txt.
+
+3. Adapted third-party material. Portions of the Gaussian-rational (Qi)
+   arithmetic, polynomial interval-box evaluators, and 1D Fejer-Riesz-Lukacs arc
+   sum-of-squares schemas in lean/Erdos791/Erdos791/LaplaceSdpCore.lean,
+   lean/Erdos791/Erdos791/LaplaceSdpTree.lean, and
+   lean/Erdos791/Erdos791/CertLeaves/Chunk00..29.lean are adapted and
+   generalized from Micael Zaretsky's December 14, 2026 Lean 4 release
+   (doi:10.5281/zenodo.25183645, version doi:10.5281/zenodo.25183646) and remain
+   under Zaretsky's MIT License, reproduced verbatim with its original copyright
+   notice in Zaretsky-LICENSE and lean/Erdos791/Zaretsky-LICENSE and in the
+   headers of the 32 adapted modules. Those notices must be kept intact.

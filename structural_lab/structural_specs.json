@@ -1,0 +1,512 @@
+{
+  "tile_check_counterexample": {
+    "t": 4,
+    "m": 4,
+    "U": 12,
+    "target_range_exclusive": 48,
+    "I": [
+      0
+    ],
+    "J": [
+      0
+    ],
+    "K": [
+      1
+    ],
+    "L": [
+      2
+    ],
+    "fourSegBasis": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      12,
+      17,
+      22,
+      24,
+      27,
+      30,
+      33
+    ],
+    "fourSegBasis_cardinality": 13,
+    "passes_relaxed_union_premise": true,
+    "fails_same_pair_premise_at_blocks": [
+      3
+    ],
+    "missing_integers_in_0_to_47": [
+      40,
+      43
+    ]
+  },
+  "verified_same_pair_placements": {
+    "placement_26_195": {
+      "l": 26,
+      "m": 195,
+      "ratio_num": 15,
+      "ratio_den": 52,
+      "ratio_float": 0.28846153846153844,
+      "I": [
+        0,
+        4,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "J": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "K": [
+        116,
+        120,
+        124,
+        128,
+        132
+      ],
+      "L": [
+        8,
+        13,
+        18,
+        23,
+        28,
+        33,
+        38,
+        43,
+        48,
+        53
+      ],
+      "cardinalities": [
+        7,
+        4,
+        5,
+        10
+      ],
+      "same_pair_uncovered_blocks": [],
+      "even_t_zero_integer_gaps_checked": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24
+      ],
+      "odd_t_missing_integer_counts": {
+        "3": 108,
+        "5": 365,
+        "7": 770,
+        "9": 1323,
+        "11": 2024
+      }
+    },
+    "placement_42_510": {
+      "l": 42,
+      "m": 510,
+      "ratio_num": 85,
+      "ratio_den": 294,
+      "ratio_float": 0.2891156462585034,
+      "kohonen_s": 5,
+      "kohonen_v": 17,
+      "I": [
+        0,
+        5,
+        112,
+        117,
+        122,
+        127,
+        132,
+        137
+      ],
+      "J": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372
+      ],
+      "K": [
+        10,
+        16,
+        22,
+        28,
+        34,
+        40,
+        46,
+        52,
+        58,
+        64,
+        70,
+        76,
+        82,
+        88,
+        94,
+        100,
+        106
+      ],
+      "L": [
+        224,
+        225,
+        226,
+        227,
+        228,
+        229
+      ],
+      "cardinalities": [
+        8,
+        11,
+        17,
+        6
+      ],
+      "same_pair_uncovered_blocks": [],
+      "even_t_zero_integer_gaps_checked": [
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    }
+  },
+  "near_miss_placements": [
+    {
+      "l": 24,
+      "m": 169,
+      "I": [
+        0,
+        4,
+        48,
+        52,
+        56,
+        60,
+        64
+      ],
+      "J": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "K": [
+        8,
+        13,
+        18,
+        23,
+        28,
+        33,
+        38,
+        43
+      ],
+      "L": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "failed_blocks": [
+        96
+      ],
+      "hole_counts_t_4_6_8_10": [
+        3,
+        17,
+        39,
+        69
+      ]
+    },
+    {
+      "l": 42,
+      "m": 511,
+      "I": [
+        0,
+        7,
+        300,
+        307,
+        314,
+        321,
+        328,
+        335,
+        342,
+        349
+      ],
+      "J": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "K": [
+        14,
+        22,
+        30,
+        38,
+        46,
+        54,
+        62,
+        70,
+        78,
+        86,
+        94,
+        102,
+        110,
+        118,
+        126,
+        134,
+        142
+      ],
+      "L": [
+        150,
+        156,
+        159,
+        160,
+        161,
+        162,
+        165,
+        171
+      ],
+      "failed_blocks": [
+        458
+      ],
+      "hole_counts_t_4_6_8_10": [
+        10,
+        28,
+        54,
+        88
+      ]
+    }
+  ],
+  "constructive_4seg_family_realization": {
+    "parameters": "s >= 1, v >= 1, a = 2*s + (s+1)*v, b = a + s*(s+1), d = 2*a + b + 1, m = d + b + 1 = 4*v*(s+1) + 2*s^2 + 10*s + 2",
+    "I": "{0, s} U {a + j*s : 0 <= j <= s}",
+    "J": "[0, s - 1] U [d, d + s]",
+    "K": "{2*s + (s + 1)*i : 0 <= i < v}",
+    "L": "[2*a, 2*a + s]",
+    "checked_sources": [
+      "paper/erdos791_nextgen_paper.tex",
+      "paper/erdos791_nextgen_paper.md"
+    ],
+    "total_blocks_l": "4*s + v + 5",
+    "verified_grid": "1 <= s <= 20, 1 <= v <= 40 (800 pairs, 0 uncovered blocks)"
+  },
+  "mixed_tile_theorem": {
+    "premise": "1 <= x and (x - 1 in K + L) and (x in J + K) and (x in J + L)",
+    "local_identity": "For even t >= 4 and 0 <= r < t*(t-1), r in (segH0 + segS1) or r in (segH0 + segSm1) or (t*(t-1) + r) in (segS1 + segSm1)",
+    "verified_even_t_range": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ],
+    "strict_separation_witness": {
+      "description": "Minimal placement failing same-pair at x=3 but satisfying mixed-tile at x=3 and covering [0, 4*t*(t-1)) for all even t >= 4",
+      "m": 4,
+      "I": [
+        0
+      ],
+      "J": [
+        0,
+        2
+      ],
+      "K": [
+        1
+      ],
+      "L": [
+        1
+      ],
+      "same_pair_uncovered_blocks": [
+        3
+      ],
+      "mixed_rule_holds_at_x": 3
+    }
+  },
+  "kohonen_s5_optimality": {
+    "kohonenL_formula": "4*s + v + 5",
+    "kohonenM_formula": "4*v*(s + 1) + 2*s^2 + 10*s + 2",
+    "envelope_formula": "2*(s + 1)^2 / (7*s^2 + 13*s + 9)",
+    "algebraic_identities_for_lean": {
+      "envelope_bound_sos": "2*(s + 1)^2 * (4*s + v + 5)^2 - (7*s^2 + 13*s + 9)*(4*v*(s + 1) + 2*s^2 + 10*s + 2) = 2*((s + 1)*v - (3*s^2 + 4*s + 4))^2",
+      "envelope_max_s5_sos": "24*(7*s^2 + 13*s + 9) - 83*(2*(s + 1)^2) = 2*(s - 5)^2",
+      "discrete_s5_factorization": "85*(v + 25)^2 - 294*(24*v + 102) = (v - 17)*(85*v - 1361)",
+      "discrete_s_ne_5_envelope_gap": "85*(7*s^2 + 13*s + 9) - 294*(2*(s + 1)^2) = 7*s^2 - 71*s + 177 (> 0 for all Nat s != 5; equals -3 at s = 5)"
+    },
+    "continuous_max_s": 5,
+    "continuous_max_v": "33/2",
+    "continuous_minus_discrete": "1/24402",
+    "continuous_max_envelope_num": 24,
+    "continuous_max_envelope_den": 83,
+    "discrete_max_s": 5,
+    "discrete_max_v": 17,
+    "discrete_max_l": 42,
+    "discrete_max_m": 510,
+    "discrete_max_num": 85,
+    "discrete_max_den": 294,
+    "adjacent_values": {
+      "E_4": "50/173",
+      "E_5": "24/83",
+      "E_6": "98/339",
+      "s5_v16_ratio": "486/1681",
+      "s5_v17_ratio": "85/294"
+    }
+  },
+  "crt_frobenius_overflow_counterexamples": [
+    {
+      "r": 8,
+      "t_decomposition": "128 + 43890",
+      "t": 44018,
+      "U": 1937540306,
+      "offsets": [
+        -57,
+        -55,
+        -49,
+        -45,
+        -33,
+        -1,
+        0
+      ],
+      "strides": [
+        43961,
+        43963,
+        43969,
+        43973,
+        43985,
+        44017,
+        44018
+      ],
+      "all_strides_pairwise_coprime": true,
+      "p": 43961,
+      "q": 43963,
+      "L_p": 44176,
+      "L_q": 44174,
+      "y": 1932569519,
+      "y_plus_U": 3870109825,
+      "bezout_certificate": {
+        "inv_p_mod_q": 21981,
+        "k_bezout": 21980,
+        "bezout_identity": "43961 * 21981 - 43963 * 21980 = 1",
+        "y_unique_residue_i_mod_q": 43962,
+        "y_minimal_nonneg_ip": 1932613482,
+        "y_impossible_in_nat": "i \u2261 43962 (mod 43963) => i >= 43962 => i*p >= 1932613482 > 1932569519 = y",
+        "y_plus_U_unique_residue_i_mod_q": 42477,
+        "y_plus_U_all_nonneg_solutions": [
+          {
+            "k_shift": 0,
+            "i": 42477,
+            "j": 45556,
+            "overflows_bound": "j = 45556 >= L_q = 44174"
+          },
+          {
+            "k_shift": 1,
+            "i": 86440,
+            "j": 1595,
+            "overflows_bound": "i = 86440 >= L_p = 44176"
+          }
+        ],
+        "y_plus_U_k_ge_2_impossible": "i >= 130403 => i*p >= 5732646283 > 3870109825 = y + U"
+      }
+    },
+    {
+      "r": 9,
+      "t_decomposition": "314 + 30030",
+      "t": 30344,
+      "U": 920727992,
+      "offsets": [
+        -65,
+        -55,
+        -49,
+        -45,
+        -33,
+        -25,
+        -1,
+        0
+      ],
+      "strides": [
+        30279,
+        30289,
+        30295,
+        30299,
+        30311,
+        30319,
+        30343,
+        30344
+      ],
+      "all_strides_pairwise_coprime": true,
+      "p": 30279,
+      "q": 30289,
+      "L_p": 30510,
+      "L_q": 30500,
+      "y": 917060063,
+      "y_plus_U": 1837788055,
+      "bezout_certificate": {
+        "inv_p_mod_q": 27260,
+        "k_bezout": 27251,
+        "bezout_identity": "30279 * 27260 - 30289 * 27251 = 1",
+        "y_unique_residue_i_mod_q": 30288,
+        "y_minimal_nonneg_ip": 917090352,
+        "y_impossible_in_nat": "i \u2261 30288 (mod 30289) => i >= 30288 => i*p >= 917090352 > 917060063 = y",
+        "y_plus_U_unique_residue_i_mod_q": 29991,
+        "y_plus_U_all_nonneg_solutions": [
+          {
+            "k_shift": 0,
+            "i": 29991,
+            "j": 30694,
+            "overflows_bound": "j = 30694 >= L_q = 30500"
+          },
+          {
+            "k_shift": 1,
+            "i": 60280,
+            "j": 415,
+            "overflows_bound": "i = 60280 >= L_p = 30510"
+          }
+        ],
+        "y_plus_U_k_ge_2_impossible": "i >= 90569 => i*p >= 2742338751 > 1837788055 = y + U"
+      }
+    }
+  ],
+  "positive_crt_sufficiency_theorem": {
+    "theorem_name": "coprime_segments_cover_block",
+    "hypotheses": "Nat.Coprime p q, 1 <= p, 1 <= q, q <= Lp, p + U / q + 1 <= Lq, (p - 1) * (q - 1) <= U",
+    "conclusion": "For every r < U, there exist i < Lp and j < Lq such that i * p + j * q = r or i * p + j * q = U + r.",
+    "proof_mechanism": "Choose 0 <= i < q with i*p congruent to r modulo q. If i*p <= r, then j = (r - i*p)/q satisfies 0 <= j <= floor(U/q) < Lq. Otherwise r < i*p <= p*(q - 1). Choose 0 <= i' < q with i'*p congruent to U + r modulo q. Since U >= (p - 1)*(q - 1), the multiple U + r - i'*p of q is at least (p - 1)*(q - 1) - p*(q - 1) = 1 - q > -q, hence nonnegative. Thus j' = (U + r - i'*p)/q satisfies 0 <= j' <= (U + r)/q < U/q + p, so j' <= p + floor(U/q) < Lq. Both first indices are below q <= Lp.",
+    "finite_regression": {
+      "domain": "1 <= p, q <= 12 coprime, (p-1)*(q-1) <= U <= (p-1)*(q-1)+q, 0 <= r < U",
+      "offsets_by_case": {
+        "direct": 14047,
+        "shifted": 11478
+      }
+    }
+  }
+}

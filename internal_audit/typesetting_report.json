@@ -1,0 +1,16 @@
+{
+  "engine": "Tectonic 0.17.0",
+  "status": "pass",
+  "exit_code": 0,
+  "pages": 24,
+  "errors": 0,
+  "warnings": 0,
+  "overfull_hboxes": 0,
+  "underfull_hboxes": 0,
+  "unresolved_citations": 0,
+  "files_sha256": {
+    "paper/erdos791_nextgen_paper.pdf": "5d485a7664923453b4c5e713a20327220fced2b9ce65656afb2e712d96a59b2d",
+    "paper/erdos791_nextgen_paper.tex": "4eb1953f66161a0988cc8c022c7cacda1993e5b1be723d15a55d4688014102a3",
+    "paper/erdos791_nextgen_paper.md": "add6669ca9568e1225c3eb76f9640ebcc8566b388bcc1bad58853bf15101b0de"
+  }
+}

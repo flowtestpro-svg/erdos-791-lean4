@@ -1,0 +1,39 @@
+{
+  "audit_round": 4,
+  "scope": "Internal computational verification of the release candidate",
+  "all_checks_passed": true,
+  "total_programmatic_suites": 20,
+  "passed_programmatic_suites": 20,
+  "failed_programmatic_suites": 0,
+  "issues_found": [],
+  "lean": {
+    "version": "4.37.0",
+    "modules": 39,
+    "source_lines": 45947,
+    "orphans": 0,
+    "reference_seconds": 259.274,
+    "warnings": 0,
+    "errors": 0,
+    "external_modules": 3609,
+    "mathlib_modules": 3312,
+    "other_external_modules": 297,
+    "lake_jobs": 7321,
+    "axiom_verifier_declarations": 182,
+    "environment_queries": 207,
+    "distinct_environment_declarations": 206,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorem_11": {
+    "general_placement_proof": "Manuscript, Section 5.4",
+    "formal_scope": "Concrete coverage and discrete ratio optimization",
+    "printed_formula_tests_per_source": 800
+  },
+  "synchronization_suites_passed": 10,
+  "typesetting_record": "internal_audit/typesetting_report.json",
+  "cleanroom_record": "internal_audit/cleanroom_audit_results.json",
+  "report_md_relpath": "internal_audit/INTERNAL_REFEREE_REPORT.md"
+}

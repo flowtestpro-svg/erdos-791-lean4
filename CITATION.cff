@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this formalization, certificate, or manuscript, please cite it as below."
+title: "Machine-Verified Explicit and Asymptotic Bounds for Finite Additive 2-Bases Supported on [0, n] (Erdős Problem #791)"
+type: software
+authors:
+  - family-names: Aten
+    given-names: Jamie
+    email: flowtestpro@gmail.com
+version: 1.0.0
+date-released: "2026-12-18"
+repository-code: "https://github.com/flowtestpro-svg/erdos-791-lean4"
+url: "https://github.com/flowtestpro-svg/erdos-791-lean4"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >-
+  Lean 4.37.0 formalization, exact certificates, and manuscript for explicit and
+  asymptotic bounds on finite additive 2-bases supported on [0, n] (Erdős
+  Problem #791). The development proves unconditionally that
+  n_2^flat(k) <= 0.422777 k^2 + 122 k for every integer k >= 1, that
+  n <= 0.422777 k^2 + 9.78 k <= 0.43233 k^2 for n >= 10^7, and that
+  lambda* <= 422777/1000000 = 0.422777 and gamma* >= 1000000/422777 > 2.36531315.
+  The exact value of the extremal constant remains open. License: the code is
+  MIT-licensed; the manuscript in paper/ is CC-BY-4.0; adapted Period-6
+  primitives from Micael Zaretsky remain under his MIT License (Zaretsky-LICENSE).
+  The formalization, certificates, and manuscript were developed and
+  cross-audited through an AI-assisted multi-model workflow (Gemini Carbon,
+  GPT Astra, Claude) and verified inside the Lean 4.37.0 kernel.
+keywords:
+  - Erdős problem 791
+  - additive combinatorics
+  - finite additive bases
+  - Lean 4
+  - formal verification
+  - sum-of-squares certificates
+references:
+  - type: software
+    title: "A machine-checked lower bound g(n)^2 / n >= 50000 / 21617 > 2.31299 for finite additive 2-bases (Erdős Problem #791)"
+    authors:
+      - family-names: Zaretsky
+        given-names: Micael
+    doi: "10.5281/zenodo.25183645"
+    year: 2026
+    license: MIT

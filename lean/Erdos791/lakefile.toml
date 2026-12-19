@@ -1,0 +1,16 @@
+name = "Erdos791"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Erdos791"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Erdos791"
+allowNonModules = true

@@ -1,0 +1,12 @@
+{
+  "lake_build_exit_code": 0,
+  "build_time_seconds": 259.274,
+  "warning_count": 0,
+  "error_count": 0,
+  "warning_lines": [],
+  "error_lines": [],
+  "removed_before_build": [],
+  "built_olean_count": 39,
+  "missing_modules": [],
+  "log_path": "finite_bridge/lean_integration/fresh_lake_build.log"
+}

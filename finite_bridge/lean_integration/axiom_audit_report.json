@@ -1,0 +1,891 @@
+{
+  "all_axioms_standard": true,
+  "allowed_standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "total_lean_files": 39,
+  "orphan_lean_files": 0,
+  "theorems_checked_count": 182,
+  "per_module_counts": {
+    "MainTheorem": 46,
+    "StructuralTiling": 33,
+    "IntermediateBridge": 89,
+    "LaplaceSdpTree": 3
+  },
+  "import_graph_root_direct_imports": [
+    "Erdos791.Basic",
+    "Erdos791.IntervalMath",
+    "Erdos791.PrimalBounds",
+    "Erdos791.StructuralTiling",
+    "Erdos791.IntermediateBridge",
+    "Erdos791.LaplaceSdpCore",
+    "Erdos791.LaplaceSdpTree",
+    "Erdos791.MainTheorem"
+  ],
+  "axiom_dependencies": {
+    "Erdos791.c_new_lt_043233": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.d_large_lt_ten": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.d_unif_le_242": [],
+    "Erdos791.basis_upper_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_upper_large_n_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_upper_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_upper_large_n_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_upper_intermediate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_upper_intermediate_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_upper_intermediate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_upper_intermediate_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_upper_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_card_upper_all_k": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_upper_all_k": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_upper_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_quadratic_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_quadratic_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_quadratic_intermediate_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_completed_square_sq_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_completed_square_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_ceil_exact_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_completed_square_sq_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_completed_square_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_ceil_exact_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_strict_root_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_strict_root_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.K0_threshold_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_explicit_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_div_explicit_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.N0_threshold_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_sq_div_explicit_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_explicit_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_pure_043233_above_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_pure_043233_above_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_pure_043233_above_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.limsup_n2Flat_div_k_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.lambdaStar_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.gammaStar_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.liminf_g_sq_div_n_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_zero_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_zero_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_one_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_le_iff_le_n2Flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_decimal_all_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.g_lower_decimal_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.gammaStar_gt_decimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.fourSegBasis_isAdd2Basis_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement26_195_params": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement26_195_samePairCover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement26_195_isAdd2Basis_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement26_195_le_n2Flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement42_510_params": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement42_510_samePairCover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement42_510_isAdd2Basis_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.placement42_510_le_n2Flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.mem_sumset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.union_premise_holds_t4_m4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.same_pair_premise_fails_t4_m4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.union_conclusion_fails_misses_40_43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.union_counterexample_misses_40_and_43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.mixed_tile_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.fourSegBasis_covers_extended": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.fourSegBasis_extended_isAdd2Basis_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.mixed_tile_strict_separation_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonenL_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_envelope_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_envelope_bound_rat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_envelope_max_s5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_envelope_eq_iff_s5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_envelope_max_s5_rat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_discrete_global_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_discrete_eq_iff_s5_v17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_s5_v17_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_discrete_global_max_rat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.kohonen_discrete_global_max_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.frobenius_overflow_r8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.frobenius_overflow_r9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.coprime_segments_cover_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.coprime_segments_cover_block_sumset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.checkCertAux_true": [],
+    "Erdos791.checkBridgeF_true": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Erdos791.checkBridgeG_true": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Erdos791.int_add_eq": [],
+    "Erdos791.int_sub_eq": [],
+    "Erdos791.int_mul_eq": [],
+    "Erdos791.int_neg_eq": [],
+    "Erdos791.nat_add_eq": [],
+    "Erdos791.nat_mul_eq": [],
+    "Erdos791.nat_pow_eq": [
+      "propext"
+    ],
+    "Erdos791.iBle_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.iBlt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.iMin_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.iMax_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.fDiv_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.cDiv_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.natFact_eq": [
+      "propext"
+    ],
+    "Erdos791.intPow_cast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.rotPairStrict_eq": [],
+    "Erdos791.vecNorm_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_le_vecNorm_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_le_vecNorm_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.dot_le_mul_vecNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_dot_le_mul_vecNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_sub_vecNorm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_sum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_complex_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_complex_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_cos_sin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_le_of_deriv_le_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.sinPoly_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.cosPoly_succ_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.hasDerivAt_sinPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.hasDerivAt_cosPoly_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.cos_sin_taylor_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_sin_sub_le_cube_div_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_cos_sub_cos_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_sin_sub_sin_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.sumTerms_cosPoly_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.sumTerms_sinPoly_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.pi_S15_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.pi_lt_22_div_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.S15_pos_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.S15_pos_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.trigIV15_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.quotientIV15_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.uniformIV15_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.mixIV15_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.isqrtCert_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.Gs_one_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.F0_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.exp_chord_vecNorm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.mkPrecompList_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.W2_lt_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.stateValid_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.initStates_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.stepStatesAtLevel_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.evalFLowerStep_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.evalGtUpperStep_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.evalG1Upper_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.PhiList_convex_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.PhiList_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.bridgeFreqs_valid_props": [],
+    "Erdos791.F0_pos_on_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.Gt_neg_and_G1_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.Gs_lt_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.vecNorm_smul_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.midVec_vecNorm_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.midpoint_uniform_vecNorm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.PhiList_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.PhiList_finset_avg_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.empirical_F0_pos_and_le_Phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.sum_orderedPairs_two_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.orderedPairs_two_mul_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.W1_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_intermediate_bound_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_intermediate_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_intermediate_bound_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_intermediate_bound_eriksson": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_intermediate_bound_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_intermediate_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_intermediate_bound_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_uniform_bridge_of_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.n2Flat_uniform_bridge_of_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.LaplaceSdp.masterTree_shape": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Erdos791.LaplaceSdp.masterTree_valid": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Erdos791.LaplaceSdp.basis_laplace_sdp_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.basis_laplace_sdp_large_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.LaplaceSdp.erdos791_laplace_sdp_list": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.LaplaceSdp.psd_congruence_quadForm_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.LaplaceSdp.psd3_wm_bound_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.LaplaceSdp.rho_mul_funcE_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.LaplaceSdp.coneTree_covers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.gammaStar_mul_lambdaStar_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.gammaStar_eq_inv_lambdaStar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.fourSegBasis_covers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.abs_deltaSum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos791.verifyTree1D_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "exact_verifier_passed": true,
+  "arithmetic_mode": "100% exact Python int and fractions.Fraction (zero float checks, zero Sylvester minors)",
+  "certificate_path": "certificate_lab/production_cert/nextgen_certificate.json",
+  "c_new": "422777/1000000",
+  "worst_leaf_index": 296,
+  "worst_leaf_exact_ratio": "43040550000000/101804618904827",
+  "c_new_minus_worst_leaf_slack": "101366726044579/101804618904827000000",
+  "N0_cutoff": 10000000,
+  "K_min": 4472,
+  "d_large": "489/50",
+  "d_large_minus_max_d_req_slack": "922378571156811/1819227445922125000",
+  "d_unif_int": 122,
+  "K_join": 4722,
+  "num_leaves_verified": 748,
+  "num_psd_leaves_verified": 171,
+  "num_psd_3x3_congruence_blocks_verified": 12312,
+  "num_zero_leading_pivot_blocks_verified": 8163,
+  "num_identically_zero_blocks_verified": 7378,
+  "num_nonzero_zero_pivot_blocks": 785,
+  "psd_block_counts_by_rank_0_to_3": [
+    7378,
+    109,
+    676,
+    4149
+  ],
+  "num_positive_Wmax_psd_leaves": 3,
+  "num_negative_Wmax_psd_leaves": 168,
+  "positive_Wmax_millionths_by_leaf": {
+    "63": 62,
+    "311": 64681,
+    "609": 75
+  },
+  "max_Wmax_leaf": 311,
+  "max_Wmax_exact": "64681/1000000",
+  "num_w0eff_increases": 6,
+  "w0eff_increase_leaves": [
+    63,
+    311,
+    476,
+    609,
+    642,
+    649
+  ],
+  "num_w0eff_decreases": 165,
+  "metadata_verified": true,
+  "twice_real_w6_minus_one": "1/472105985",
+  "tree_stats_verified": {
+    "num_leaves": 748,
+    "num_split4": 81,
+    "num_split4_rot": 78,
+    "num_bisect": 270,
+    "max_tree_depth": 20,
+    "max_pythagorean_hypotenuse_d": 733
+  },
+  "num_active_harmonics": 27,
+  "root_split_r": 5,
+  "root_quadrant_leaf_counts": [
+    702,
+    44,
+    1,
+    1
+  ],
+  "rotated_rays_x_y_d": [
+    [
+      21,
+      20,
+      29
+    ],
+    [
+      -20,
+      21,
+      29
+    ],
+    [
+      -21,
+      -20,
+      29
+    ],
+    [
+      20,
+      -21,
+      29
+    ]
+  ],
+  "formal_rational_margins": {
+    "chord_K_end_margin": "8859638677836455168693970049772665672816206436659148240582901937674448998010781/34375000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "chord_W_end_margin": "277861642372840851851245615960001935632064372002163730321663601327470480317770148641506230929/2234375000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "chord_G_end_margin": "11925151593265621363090578265340958184561674581044841402915490452089505639519108261972645232328459219/95896528203125000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "envelope_deriv_sos_slack": "6236974219/10000000000000000",
+    "envelope_anchor_total_slack": "162051550676694741803261786048803057687379402283193381/24186093750000000000000000000000000000000000000000000000000",
+    "min_leaf_K_sos_slack": "93277091/10000000000000000",
+    "min_leaf_G_sos_slack": "3912231/2500000000000000",
+    "min_leaf_W_sos_slack": "38427943/10000000000000000"
+  }
+}

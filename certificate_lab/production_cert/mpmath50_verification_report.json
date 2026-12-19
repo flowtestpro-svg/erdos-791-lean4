@@ -1,0 +1,65 @@
+{
+  "mpmath50_verifier_passed": true,
+  "precision_digits": 50,
+  "certificate_path": "certificate_lab/production_cert/nextgen_certificate.json",
+  "continuous_50digit_interval_audit": {
+    "max_true_continuous_asymptotic_ratio_50d_str": "0.4227690345666490548458438",
+    "max_true_continuous_asymptotic_ratio_float": 0.42276903456664905,
+    "worst_true_continuous_leaf_index": 296,
+    "max_formal_finite_N0_ratio_50d_str": "0.4227760043013064137823475",
+    "sup_exp_neg_lam_t_mul_funcE_50d_ub_str": "0.9999834457277130604329815",
+    "continuous_envelope_headroom_below_1_float": 1.655427228693957e-05,
+    "min_exp_neg_lam_t_mul_funcE_50d_lb_float": 0.999827492086745,
+    "max_deriv_operator_ub_float": 0.00018654208082176843,
+    "certified_B_up_over_D_wm_float": 0.000295,
+    "max_ITable_vs_true_pi3_err_float": 6.044952255096909e-08,
+    "max_ITable_vs_alpha_rat_err_float": 4.721904458094608e-08
+  },
+  "sampled_grid_diagnostics": {
+    "arithmetic": "NumPy binary64, approximate minima only. Exact SOS slacks certify the arcs.",
+    "nodes_per_arc_including_endpoints": 16385,
+    "applicable_leaves": {
+      "K": 748,
+      "G": 748,
+      "W": 171
+    },
+    "minimizers_zero_based_leaf_and_node": {
+      "K": [
+        500,
+        12204
+      ],
+      "G": [
+        6,
+        2091
+      ],
+      "W": [
+        631,
+        13626
+      ]
+    }
+  },
+  "numerical_floating_point_margins": {
+    "c_new_minus_true_continuous_asymptotic_float": 7.965433350945154e-06,
+    "c_new_minus_finite_N0_worst_leaf_float": 9.956986935862176e-07,
+    "d_large_minus_max_leaf_paired_d_req_float": 0.0005070166312762934,
+    "min_dual_cone_ray_dot_margin_float": 0.0,
+    "min_socp_disk_radius_margin_float": -2.6727647100921956e-51,
+    "min_psd_3x3_eigenvalue_50d_str": "-4.0783152924990778292e-56",
+    "all748_sampled_binary64_min_K_grid_float": 1.4130128004996578e-05,
+    "all748_sampled_binary64_min_G_grid_float": 1.4384525527155745e-05,
+    "all171_psd_sampled_binary64_min_W_grid_float": 2.7906414456907447e-05,
+    "top25_bottleneck_min_K_grid_value_float": 2.392601111056436e-05,
+    "top25_bottleneck_min_G_grid_margin_float": 4.2772429291293435e-05,
+    "top25_bottleneck_min_W_grid_margin_float": 6.725795296023615e-05
+  },
+  "formal_lean_rational_margins": {
+    "c_new_exact_rational": "422777/1000000",
+    "worst_leaf_exact_rational": "43040550000000/101804618904827",
+    "c_new_minus_worst_leaf_exact_rational": "101366726044579/101804618904827000000",
+    "c_new_minus_worst_leaf_ppm": 0.9956986935862177,
+    "formal_envelope_anchor_slack_ppm": 6.700195258967552,
+    "min_leaf_K_sos_remainder_margin_50d_str": "9.3277091e-9",
+    "min_leaf_G_sos_remainder_margin_50d_str": "1.5648924e-9",
+    "min_leaf_W_sos_remainder_margin_50d_str": "3.8427943e-9"
+  }
+}

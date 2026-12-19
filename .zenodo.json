@@ -1,0 +1,45 @@
+{
+  "title": "Machine-Verified Explicit and Asymptotic Bounds for Finite Additive 2-Bases Supported on [0, n] (Erdős Problem #791)",
+  "upload_type": "software",
+  "description": "<p><strong>Machine-Verified Explicit and Asymptotic Bounds for Finite Additive 2-Bases Supported on [0, n] (Erdős Problem #791)</strong>, version 1.0.0.</p>\n<p>Let g(n) be the minimum size |A| of A ⊆ {0, ..., n} with A + A ⊇ {0, ..., n} (0 counted in |A|), n_2^flat(k) the dual maximum range, λ* = limsup n_2^flat(k)/k^2, and γ* = liminf g(n)^2/n = 1/λ*. This deposit contains a Lean 4.37.0 formalization (39 modules, pinned Mathlib b19a33db3379b26e9dd8e640ee93c4f0548fca0a), exact rational/integer and 50-digit interval certificates with replay scripts, and the manuscript (LaTeX, Markdown, PDF). The following are proved unconditionally in Lean 4.37.0:</p>\n<ul>\n<li>Uniform bound for all k ≥ 1: n_2^flat(k) ≤ 0.422777 k^2 + 122 k (g(n) &gt; 1.53795746 √n − 144.284103 for all n ≥ 0).</li>\n<li>Large-n bound for n ≥ 10^7: n ≤ 0.422777 k^2 + 9.78 k ≤ 0.43233 k^2 (g(n) &gt; 1.53795746 √n − 11.566382).</li>\n<li>Asymptotic constants: λ* ≤ 422777/1000000 = 0.422777 and γ* ≥ 1000000/422777 &gt; 2.36531315.</li>\n</ul>\n<p>The exact constant in Erdős Problem #791 remains open. The bound 0.422777 improves the strongest published journal bound (Yu 2015, 0.4585) and the strongest prior Lean-verified bound (Zaretsky, Lean 4, December 14, 2026, 0.43234), and strictly improves every tabulated prior published and Lean-verified closed-form lower bound on g(n) for all integers n ≥ 862. Prior December 2026 work credited: Zaretsky (0.43234, Lean 4, December 14, 2026; concept DOI 10.5281/zenodo.25183645, version DOI 10.5281/zenodo.25183646), Eriksson (0.4484 and &lt; 0.4475, December 9–10, 2026), and Li (0.4450, December 9, 2026). Moenius (December 16, 2026) reports a stronger external continuous numerical certificate (λ* &lt; 0.41495) that is not formalized in Lean.</p>\n<p><strong>AI disclosure:</strong> The formalization, certificates, and manuscript were developed and cross-audited through an AI-assisted multi-model workflow (Gemini Carbon, GPT Astra, Claude) and verified inside the Lean 4.37.0 kernel (standard axioms [propext, Classical.choice, Quot.sound] only, 0 sorry, 0 native_decide, 0 custom axioms). The author, Jamie Aten, takes full responsibility for the contents.</p>\n<p><strong>Licenses:</strong> code under the MIT License; manuscript (paper/) under CC-BY-4.0; adapted Period-6 Gaussian-rational and SOS primitives from Micael Zaretsky remain under his MIT License (Zaretsky-LICENSE).</p>",
+  "creators": [
+    {
+      "name": "Aten, Jamie"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-18",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "Erdős problem 791",
+    "additive combinatorics",
+    "finite additive bases",
+    "additive 2-basis",
+    "Rohrbach problem",
+    "Lean 4",
+    "formal verification",
+    "sum-of-squares certificates",
+    "number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25183645",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25183646",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/flowtestpro-svg/erdos-791-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Contact: flowtestpro@gmail.com. Code: MIT. Manuscript: CC-BY-4.0. Adapted material: Micael Zaretsky, MIT (Zaretsky-LICENSE)."
+}
