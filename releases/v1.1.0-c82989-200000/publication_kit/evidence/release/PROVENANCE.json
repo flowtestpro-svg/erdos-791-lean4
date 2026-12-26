@@ -1,0 +1,29 @@
+{
+  "accepted_source_inventory_sha256": "e9682aedc6aa06fa1acfca1a41736e0f570fbe22bf405c9a38899643f01b17de",
+  "approved_release_files": {
+    "tools/artifact_inventory_guard.py": "cb7df3d887584ef37f466dc54410576063e26efc2205bb4500ac3c67feb144ed",
+    "tools/reproduce_canonical.py": "ebee0334988c9495a454106953955a4971f244d3a39167b179e1a61cc352db7c",
+    "verify.py": "87901b74e8f37bd72f3ff9673d06152a2b2bee0531d048bf7a29dff7bb2eba0a"
+  },
+  "assembler_sha256": "8c09c5ef72b32c1ea1181fcfdf9a961b08cf9759c6231c3fcd6adfbab7d84ebb",
+  "coefficient": "82989/200000",
+  "excluded_unused_tool": "check_lean_closure.py",
+  "freeze_helper_sha256": "ebfb9e1d1c8820ee721720ec8867db72b4dde0f9603bd86077b951a5a03b4aae",
+  "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
+  "omitted_staging_files": [
+    "PREPARATION_PROGRESS.json",
+    "UPDATE_RECEIPT.json"
+  ],
+  "original_input_archives": {
+    "Erdos791_Astra_Referee_Package.zip": "7c886f48168a852b821bbdcf7d82b355ac80dc521b5a24766d748e6c948c3209",
+    "Erdos791_Astra_Research_State.zip": "b84b212b19f351c9b8749062c8aaf960c9507651a27b830ffe32f6656c397e0e"
+  },
+  "project_files": 181245,
+  "proof_configuration_sha256": "13eae6319c70f4a85aec4ef934cc75b0d47e6d3510df36ccafc8762be45b3fe8",
+  "readiness_helper_sha256": "8fb68b36cdce71c36fa3c716e117af069783b88bd5c609717b44391432f73203",
+  "readme_sha256": "b3b4c64e2b7d91ec7d3da89a0f84ed39dba2555ec85a96a7445be8f32be3e4b0",
+  "report_sha256": "6d113cb77bb8cc402493d07e647bc039739616df32b60eadd52adc096084a5a2",
+  "source_export_metadata_is_historical_provenance": true,
+  "source_export_metadata_sha256": "0309f69e911a74a0ce536bebc6b255bb0558df0bdf557f0d35bca97b33787aed",
+  "vendor_files": 10410
+}

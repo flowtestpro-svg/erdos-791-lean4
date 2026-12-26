@@ -1,0 +1,63 @@
+{
+  "readiness_helper_sha256": "8fb68b36cdce71c36fa3c716e117af069783b88bd5c609717b44391432f73203",
+  "readiness_result": {
+    "all_modules": 184866,
+    "archive_frozen": false,
+    "archive_published": false,
+    "artifact_guard_post_sha256": "bea7ff7006435f226d60c7b183c5dc9039df28da84da8d94e2a8aed40a58f449",
+    "artifact_guard_pre_sha256": "e60b8ff3b285310f1ff95e1a08c01891db122f47b6890380b35b6c923a6af6e6",
+    "build_report_sha256": "3a1d33d20d46d64867f74bdbe002339c76821de4d56b0a84403e1ac453578006",
+    "byte_identical_numeric_modules": 5,
+    "checker_runs_lean": false,
+    "closure": {
+      "customAxioms": "0",
+      "externMetadata": "60",
+      "extraProofRoots": "266",
+      "forbidden": "0",
+      "modules": "181243",
+      "opaques": "2",
+      "projectConstants": "8950948",
+      "projectTheorems": "5097234",
+      "unsafeMetadata": "0",
+      "visited": "8993242"
+    },
+    "installed_release_files": {
+      "tools/artifact_inventory_guard.py": "cb7df3d887584ef37f466dc54410576063e26efc2205bb4500ac3c67feb144ed",
+      "tools/reproduce_canonical.py": "ebee0334988c9495a454106953955a4971f244d3a39167b179e1a61cc352db7c",
+      "verify.py": "87901b74e8f37bd72f3ff9673d06152a2b2bee0531d048bf7a29dff7bb2eba0a"
+    },
+    "installed_targets_sha256": "9e6f99050bf87692f23f6333783f1ad997751707a7710a5eb9b4164a108bbf02",
+    "mutation_report_sha256": "0fa5443454c56c78eb8191137bf8922a86406be5a830e5c073e2c2426ed5238a",
+    "mutations": {
+      "closure_cases": 14,
+      "hygiene_cases": 17,
+      "semantic_cases": 46
+    },
+    "prepared_sha256": "288312a34b7127ed20d4d492b92ff9fe6f854c8f2e33ec7e8e2c9d76d252e999",
+    "project_modules": 181243,
+    "proof_configuration_sha256": "13eae6319c70f4a85aec4ef934cc75b0d47e6d3510df36ccafc8762be45b3fe8",
+    "release_evidence_ready": true,
+    "remaining_release_steps": [
+      "prepare concise final report and evidence inventory",
+      "freeze source-only archive with SHA256SUMS and hygiene verification",
+      "check deterministic archive and publish its SHA-256",
+      "independent referee uses the separate fresh-build and mutation verifier"
+    ],
+    "reproducibility_report_sha256": "b3aeb8cd8645f5073c67c52e074b4722bfbfc75458b0fdda01c9aeafc206a4f9",
+    "sealed_target_fresh_byte_identity": true,
+    "source_inventory_sha256": "e9682aedc6aa06fa1acfca1a41736e0f570fbe22bf405c9a38899643f01b17de",
+    "status": "complete canonical evidence checked; separate freeze review may proceed"
+  },
+  "readiness_result_is_historical_pre_assembly_evidence": true,
+  "readiness_result_sha256": "82157718e164eb63912fe896c5d6f8d0220064eed140bb81a990ebc267e752f5",
+  "report_digests": {
+    "artifact_guard_post": "bea7ff7006435f226d60c7b183c5dc9039df28da84da8d94e2a8aed40a58f449",
+    "artifact_guard_pre": "e60b8ff3b285310f1ff95e1a08c01891db122f47b6890380b35b6c923a6af6e6",
+    "canonical_report": "3a1d33d20d46d64867f74bdbe002339c76821de4d56b0a84403e1ac453578006",
+    "closure_nodes": "dd130816dc67a440748e6860f6157de03e812a5fb647e886fc0af9142198edbb",
+    "mutations": "0fa5443454c56c78eb8191137bf8922a86406be5a830e5c073e2c2426ed5238a",
+    "numeric_reproduction": "b3aeb8cd8645f5073c67c52e074b4722bfbfc75458b0fdda01c9aeafc206a4f9",
+    "prepared": "288312a34b7127ed20d4d492b92ff9fe6f854c8f2e33ec7e8e2c9d76d252e999"
+  },
+  "status": "complete production evidence accepted before source archive assembly"
+}

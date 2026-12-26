@@ -1,0 +1,8 @@
+{
+  "combined": "Erdos791.Astra.basis_upper_82989_combined",
+  "lambda": "Erdos791.Astra.lambdaStar_le_82989",
+  "shifted_finite": "Erdos791.Astra.shifted_basis_upper_82989",
+  "status": "all five declarations accepted by the complete source replay and actual-body closure audit",
+  "strict": "Erdos791.Astra.lambdaStar_lt_41495",
+  "uniform": "Erdos791.Astra.basis_upper_82989"
+}

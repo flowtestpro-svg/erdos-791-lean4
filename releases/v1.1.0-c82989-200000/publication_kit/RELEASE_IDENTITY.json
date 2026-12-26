@@ -1,0 +1,67 @@
+{
+  "kind": "publication kit; selected evidence only, not the complete proof archive",
+  "result": "lambdaStar <= 82989/200000 = 0.414945 < 0.41495",
+  "full_proof_archive": "Erdos791_c82989_200000_Lean4_37_0_Referee_Source.zip",
+  "full_proof_archive_bytes": 3479132554,
+  "full_proof_archive_sha256": "4c169e1c331b3b5e7ac1b54fe14053b9e91ede666e5c8f93773541a14a8079d2",
+  "revision": "license attribution revision 1",
+  "lean_version": "4.37.0",
+  "basic_sha256": "b0f0bdc2bee1a8351dd1c64bb7ec5e3cea8676769bd9c890866093add39be589",
+  "source_manifest_sha256": "7b14b1bd30b026705db1e3b8d71b34712287ab9a33e727e5f61b4eed1bec7d4d",
+  "predecessor_archive_sha256": "bbd9a0283a5cca3b0091770482b29c59fe321c98e60db07cea376883c566c785",
+  "all_preexisting_source_files_unchanged": true,
+  "referee_status": "predecessor returned for attribution-only revision; correction packaged; renewed adjudication not supplied",
+  "external_publication_performed_by_kit_preparer": false,
+  "selected_release_files": [
+    {
+      "path": "README.md",
+      "bytes": 4822,
+      "sha256": "b3b4c64e2b7d91ec7d3da89a0f84ed39dba2555ec85a96a7445be8f32be3e4b0"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 9178,
+      "sha256": "6d113cb77bb8cc402493d07e647bc039739616df32b60eadd52adc096084a5a2"
+    },
+    {
+      "path": "EVIDENCE.json",
+      "bytes": 3375,
+      "sha256": "2af376992678f7572d80d3a0e943c0616aaab7f9ec15031349d297bc38270c3a"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1768,
+      "sha256": "21bb2fdbaaf7f1557dcf8e371a77368420ce3057228086d2c2ce75606cc4b85e"
+    },
+    {
+      "path": "TARGETS.json",
+      "bytes": 381,
+      "sha256": "d352e938283d8aabbd675afeb1c34f47d64d8729b562957a2fca8b2e9677a2e2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 2491,
+      "sha256": "b298dbd43496c5716570ab9652f7b9e9d8ff78f908c93b31a788dc415086d971"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 2057,
+      "sha256": "de592bcba00585f6ba3404587539455b9985d9023ff0e2b4702a70b5fc9e9a3b"
+    },
+    {
+      "path": "PACKAGING_REVISION.json",
+      "bytes": 2003,
+      "sha256": "54d814e13a793d2864023e8c0ad9da495d0d6ca6db48ac700d781a00c23fd88b"
+    },
+    {
+      "path": "source/ScopeTopology/Final.lean",
+      "bytes": 1566,
+      "sha256": "c17ca1ecf04545fa0732da24d785e1ef4f874c1b331e45f17bc5cb57bd796d72"
+    },
+    {
+      "path": "source/Erdos791/Basic.lean",
+      "bytes": 49723,
+      "sha256": "b0f0bdc2bee1a8351dd1c64bb7ec5e3cea8676769bd9c890866093add39be589"
+    }
+  ]
+}

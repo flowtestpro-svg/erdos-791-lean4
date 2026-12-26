@@ -1,0 +1,32 @@
+{
+  "status": "not submitted by preparation of this kit",
+  "artifact_sha256": "4c169e1c331b3b5e7ac1b54fe14053b9e91ede666e5c8f93773541a14a8079d2",
+  "verified_creators": null,
+  "github": {
+    "status": "pending",
+    "release_url": null,
+    "tag": null,
+    "commit_url": null,
+    "published_at": null
+  },
+  "zenodo": {
+    "status": "pending",
+    "version_doi": null,
+    "concept_doi": null,
+    "record_url": null,
+    "published_at": null,
+    "uploaded_archive_sha256": null
+  },
+  "airr": {
+    "status": "pending",
+    "service_url": null,
+    "record_url": null,
+    "submitted_at": null
+  },
+  "moderator": {
+    "status": "pending",
+    "thread_or_receipt": null,
+    "submitted_at": null,
+    "response": null
+  }
+}

@@ -1,0 +1,36 @@
+Erdos791 c = 82989/200000 -- attribution revision 1
+==================================================
+
+Marlon Moenius
+  Copyright (c) 2026 Marlon Moenius. MIT-licensed upstream code and
+  certificate material from the erdos-791 project contributed to the
+  inherited Fourier-bridge lineage used by this submission.
+  The recorded upstream revision is
+  doubleMcyber/erdos-791, f7804398dc6cea3d546606fc0556192863b0ccbf.
+
+Micael Zaretsky
+  Copyright (c) 2026 Micael Zaretsky. MIT-licensed Gaussian-rational,
+  interval and Fejer-Riesz/SOS primitives were supplied with the V4 seed
+  and adapted in the Laplace-SDP modules. The existing per-file notices,
+  including those in source/Erdos791/LaplaceSdpCore.lean, are retained.
+
+LICENSE reproduces both original copyright, permission and warranty
+notices in full. These attributions describe the incorporated upstream
+material; they do not assign authorship of the entire submission to either
+upstream author or replace other applicable licenses. Existing dependency
+licenses and nested third-party notices under vendor/ are retained exactly.
+Moenius's upstream documentation is separately licensed under CC BY 4.0;
+this MIT attribution covers the incorporated code and certificate material.
+
+This revision adds only LICENSE, NOTICE and PACKAGING_REVISION.json and
+regenerates SHA256SUMS. Every pre-existing manifest-listed file, including
+all Lean sources, certificates, dependency sources, verification scripts,
+README.md, REPORT.md, EVIDENCE.json and PROVENANCE.json, is byte-identical
+to the audited predecessor archive. Basic.lean and Final.lean are unchanged.
+No Lean recompilation or mathematical change is part of this revision.
+
+The retained REPORT.md, EVIDENCE.json and PROVENANCE.json document the
+original proof acceptance and predecessor assembly. PACKAGING_REVISION.json
+records this attribution-only delta. The new external assembly receipt and
+ZIP checksum describe the revised package. The unchanged verify.py command
+in README.md remains the entry point for a fresh independent proof replay.
